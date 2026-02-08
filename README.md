@@ -7,8 +7,7 @@ That immediately shifts business focus: retention, loyalty, and targeted marketi
 
 This project was built to answer real business questions like that — using SQL first, Power BI second.
 
-![Executive Overview](screenshots\DB1.png)
-
+![Executive Overview](screenshots/DB1.png)
 
 ---
 
@@ -56,7 +55,7 @@ Transactional e-commerce data including:
 
 This mirrors warehouse design used in production analytics teams.
 
-![Executive Overview](screenshots\SQL_query.png)
+![Executive Overview](screenshots/SQL_query.png)
 
 
 ---
