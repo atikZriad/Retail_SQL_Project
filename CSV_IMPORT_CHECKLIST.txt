@@ -1,0 +1,10 @@
+CSV IMPORT CHECKLIST
+
+1. Run 01_create_tables.sql in a NEW, EMPTY database.
+2. Import online_retail.csv into public.staging_online_retail.
+3. Select CSV, Header=Yes, delimiter comma, UTF8.
+4. Source order: index, InvoiceNo, StockCode, Description, Quantity, InvoiceDate, UnitPrice, CustomerID, Country.
+5. Destination order: row_id, invoice_no, stock_code, description, quantity, invoice_date, unit_price, customer_id, country.
+6. Do not filter rows during import.
+7. Run 02_load_model.sql, then 03_powerbi_views.sql.
+8. Run 04_business_questions.sql for the analysis queries.
